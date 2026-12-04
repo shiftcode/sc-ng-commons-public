@@ -3,6 +3,23 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [17.0.0](https://github.com/shiftcode/sc-ng-commons-public/compare/v16.0.4...v17.0.0) (2026-12-04)
+
+### Build System
+
+- use new library builder from angular ([4956d6a](https://github.com/shiftcode/sc-ng-commons-public/commit/4956d6ac96fd3bf5c582511f80bb3f91a7df63b7))
+
+### Features
+
+- **local-storage:** provide LocalStorage in root without setup ([cf86e4c](https://github.com/shiftcode/sc-ng-commons-public/commit/cf86e4ccb6cd451e73dd4322fc9f3300bb4c4be7))
+
+### BREAKING CHANGES
+
+- - require angular@^22.3.0
+- **local-storage:** `provideLocalStorage` and `LOCAL_STORAGE_OPTIONS` are no longer exported.
+  Replace `provideLocalStorage({ prefix })` with `provideLocalStorageOptions({ prefix })`.
+  Simply removing the call changes the prefix to `${APP_ID}.` (`ng.` by default).
+
 ## [16.0.4](https://github.com/shiftcode/sc-ng-commons-public/compare/v16.0.3...v16.0.4) (2026-11-27)
 
 **Note:** Version bump only for package sc-ng-commons-public
